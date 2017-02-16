@@ -3,7 +3,10 @@
 
 ## Using Vision (the graphical application)
 ### First Person Mode
-To toggle between flying (default) and walking press [`Tab ↹`](http://cdn.computerhope.com/keyboard/tab.jpg). Hold down right-click to rotate your head, and use `WASD` on your keyboard while holding down right-click to move around. We suggest playing around with it for a little while, to get used to it before you start using the tools.
+To toggle between flying (default) and walking press `Tab ↹`.
+<br><img src="http://cdn.computerhope.com/keyboard/tab.jpg" width=400>
+
+Hold down right-click on your mouse to rotate your head, and use `WASD` on your keyboard while holding down right-click to move around. We suggest playing around with it for a little while, to get used to it before you start using the tools.
 
 #### Tools
 To toggle a tool on and off, simply click the button for it (or number buttons on your keyboard, 1 through 4).
@@ -27,8 +30,8 @@ To enable Virtual Reality, click the man with a VR Headset on. This automaticall
 You have the following tools on the right controller:
 * In 1:50 overlook mode
   * Section cut: Hold grip button, and move your controller around.
-    * To toggle between locking the section cutter in the y-plane and free-form, click the home button.
-  * Teleport to 1:1: Hold down trigger, aim and let go to teleport.
+    * To toggle between locking the section cutter in the y-plane and free-form, click the home button (`B` on Oculus Touch).
+  * Teleport to 1:1: Hold down the trigger, aim and let go to teleport.
 * In 1:1
   * Teleporter: Hold trigger to target your teleport, then let go to move.
     * You can move your finger on the pad while holding down the trigger, to rotate your space (and thereby yourself in VR).
