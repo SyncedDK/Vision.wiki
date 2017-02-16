@@ -1,7 +1,7 @@
 # How to use Synced Vision
 > Helpful hints to get you started with Synced Vision (beta).
 
-## Using Vision (the graphical application)
+## Using Vision
 ### First Person Mode
 To toggle between flying (default) and walking press `Tab ↹`.
 <br><img src="http://cdn.computerhope.com/keyboard/tab.jpg" width=400>
