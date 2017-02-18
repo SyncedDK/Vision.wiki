@@ -1,8 +1,7 @@
-# How to use Synced Vision
 > Helpful hints to get you started with Synced Vision (beta).
 
-## Using Vision
-### First Person Mode
+# Using Vision
+## First Person Mode
 To toggle between flying (default) and walking press `Tab ↹`.
 <br><img src="http://cdn.computerhope.com/keyboard/tab.jpg" width=400>
 
@@ -23,10 +22,10 @@ To toggle a tool on and off, simply click the button for it (or number buttons o
   * Click and drag the controls to change the time of day, the light intensity (how much the sun shines), and the reflection intensity (how much reflection is passed onto other objects).
   * If you want to see how lights work at night, we suggest turning the time of day to `00:00` and turning reflection intensity way down.
 
-### Virtual Reality Mode
+## Virtual Reality Mode
 To enable Virtual Reality, click the man with a VR Headset on. This automatically disables the First Person, which can be enabled again by clicking the `FPS` toggle.
 
-#### VR Tools
+### VR Tools
 You have the following tools on the right controller:
 * In 1:50 overlook mode
   * Section cut: Hold grip button, and move your controller around.
@@ -41,15 +40,15 @@ You have the following tools on the right controller:
   * Move time forward: Hold grip button.
   * Back to 1:50 overlook mode: Press home button (`B` on Oculus Touch).
 
-## Using the launcher
+# Using the launcher
 The launcher application can be opened via Revit (`Open Launcher` button under `Addins`), or through the shortcut on your desktop or in your start menu (search for `launcher`).
 
 To add a model to the launcher (for easy access), drag and drop a supported model file to the window. Then the model can be loaded in Vision by simply clicking on it in the launcher.
 
 To rename or delete a model, right-click it in the launcher.
 
-## Opening a model via Revit (2015/2016/2017)
+# Opening a model via Revit (2015/2016/2017)
 Open your model in Revit, then open a 3D view and click the `View in Vision` button under `Addins`. Revit will then convert the project to the Synced format, which will load in Vision after conversion.
 
-## Which model file-types are supported?
+# Which model file-types are supported?
 `.OBJ`, `.SVO`, and Revit files through our addin.
