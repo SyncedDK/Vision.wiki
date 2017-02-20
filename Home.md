@@ -19,8 +19,7 @@ To toggle a tool on and off, simply click the button for it (or number buttons o
   * With draggable on: left-click a point on an object in your 3D scene, and drag until you have fully measured what you wanted.
   * With draggable off: left-click a point on an object in your 3D scene once, then left-click another point to create a measure between those two points.
 4. Sun control
-  * Click and drag the controls to change the time of day, the light intensity (how much the sun shines), and the reflection intensity (how much reflection is passed onto other objects).
-  * If you want to see how lights work at night, we suggest turning the time of day to `00:00` and turning reflection intensity way down.
+  * Click and drag the controls to change the time of day, the light intensity (how much the sun shines).
 
 ## Virtual Reality Mode
 To enable Virtual Reality, click the man with a VR Headset on. This automatically disables the First Person, which can be enabled again by clicking the `FPS` toggle.
