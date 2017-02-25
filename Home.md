@@ -1,5 +1,19 @@
 > Helpful hints to get you started with Synced Vision (beta).
 
+<details>
+<summary>Table of Contents</summary>
+
+* [Using Vision](#using-vision)
+  * [First Person Mode](#first-person-mode)
+    * [Tools](#tools)
+    * [Extra Options](#extra-options)
+  * [Virtual Reality Mode](#virtual-reality-mode)
+    * [VR Tools](#vr-tools)
+* [Using the Launcher](#using-the-launcher)
+* [Opening a model via Revit](#opening-a-model-via-revit)
+* [Which model file-types are supported?](#which-model-file-types-are-supported?)
+</details>
+
 # Using Vision
 ## First Person Mode
 To toggle between flying (default) and walking press `Tab ↹`.
@@ -7,7 +21,7 @@ To toggle between flying (default) and walking press `Tab ↹`.
 
 Hold down right-click on your mouse to rotate your head, and use `WASD` on your keyboard while holding down right-click to move around. We suggest playing around with it for a little while, to get used to it before you start using the tools.
 
-#### Tools
+### Tools
 To toggle a tool on and off, simply click the button for it (or number buttons on your keyboard, 1 through 4).
 
 1. Bucket painter
@@ -20,6 +34,14 @@ To toggle a tool on and off, simply click the button for it (or number buttons o
   * With draggable off: left-click a point on an object in your 3D scene once, then left-click another point to create a measure between those two points.
 4. Sun control
   * Click and drag the controls to change the time of day, the light intensity (how much the sun shines).
+
+### Extra Options
+* Wand/Rendering: get rendering quality
+  * Auto toggle: when on, rendering quality will activate after a short while after letting go of the right-click button on your mouse. Otherwise, it will always be on.
+  * High AA: turn high anti-aliasing on and off, can be quite heavy on your machinery.
+  * Note that while rendering quality is on, the performance might take a hit.
+* Light toggle: click the lightbulb to turn lights on and off.
+  * Not using Revit, and want lights in your models? Give your light objects a name that starts with "Lighting Fixtures". We are planning to make this process simpler for non-Revit users at some time down the line.
 
 ## Virtual Reality Mode
 To enable Virtual Reality, click the man with a VR Headset on. This automatically disables the First Person, which can be enabled again by clicking the `FPS` toggle.
@@ -39,14 +61,14 @@ You have the following tools on the right controller:
   * Move time forward: Hold grip button.
   * Back to 1:50 overlook mode: Press home button (`B` on Oculus Touch).
 
-# Using the launcher
+# Using the Launcher
 The launcher application can be opened via Revit (`Open Launcher` button under `Addins`), or through the shortcut on your desktop or in your start menu (search for `launcher`).
 
 To add a model to the launcher (for easy access), drag and drop a supported model file to the window. Then the model can be loaded in Vision by simply clicking on it in the launcher.
 
 To rename or delete a model, right-click it in the launcher.
 
-# Opening a model via Revit (2015/2016/2017)
+# Opening a model via Revit
 Open your model in Revit, then open a 3D view and click the `View in Vision` button under `Addins`. Revit will then convert the project to the Synced format, which will load in Vision after conversion.
 
 # Which model file-types are supported?
