@@ -9,7 +9,7 @@
     * [VR Tools](#vr-tools)
 * [Using the Launcher](#using-the-launcher)
 * [Opening a model via Revit](#opening-a-model-via-revit)
-* [Which model file-types are supported?](#which-model-file-types-are-supported?)
+* [Which model file-types are supported?](#which-model-file-types-are-supported)
 
 # Using Vision
 ## First Person Mode
