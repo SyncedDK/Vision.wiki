@@ -69,4 +69,4 @@ To rename or delete a model, right-click it in the launcher.
 Open your model in Revit, then open a 3D view and click the `View in Vision` button under `Addins`. Revit will then convert the project to the Synced format, which will load in Vision after conversion.
 
 # Which model file-types are supported?
-`.OBJ`, `.SVO`, and Revit files through our addin.
+`.OBJ`, `.SVO`, and Revit files through our addin. Support for more file-types and 3D applications are in the works.
