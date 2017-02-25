@@ -1,8 +1,6 @@
 > Helpful hints to get you started with Synced Vision (beta).
 
-<details>
-<summary>Table of Contents</summary>
-
+### Table of Contents
 * [Using Vision](#using-vision)
   * [First Person Mode](#first-person-mode)
     * [Tools](#tools)
@@ -12,7 +10,6 @@
 * [Using the Launcher](#using-the-launcher)
 * [Opening a model via Revit](#opening-a-model-via-revit)
 * [Which model file-types are supported?](#which-model-file-types-are-supported?)
-</details>
 
 # Using Vision
 ## First Person Mode
