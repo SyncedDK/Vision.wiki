@@ -6,6 +6,7 @@
     * [Tools](#tools)
     * [Extra Options](#extra-options)
   * [Virtual Reality Mode](#virtual-reality-mode)
+    * [SteamVR is Required](#steamvr-is-required)
     * [VR Tools](#vr-tools)
 * [Using the Launcher](#using-the-launcher)
 * [Opening a model via Revit](#opening-a-model-via-revit)
@@ -42,6 +43,13 @@ To toggle a tool on and off, simply click the button for it (or number buttons o
 
 ## Virtual Reality Mode
 To enable Virtual Reality, click the man with a VR Headset on. This automatically disables the First Person, which can be enabled again by clicking the `FPS` toggle.
+
+### SteamVR is Required
+To use your Oculus Rift or HTC Vive headset in Vision, you will need to get SteamVR (which enables our dependency on the OpenVR SDK).
+
+If you have the Oculus headset, you must do [this](https://support.steampowered.com/kb_article.php?ref=3180-UPHK-0900) before installing SteamVR.
+
+To download and install Steam and SteamVR, complete step #8 on [this page](https://support.steampowered.com/steamvr/HTC_Vive/).
 
 ### VR Tools
 You have the following tools on the right controller:
